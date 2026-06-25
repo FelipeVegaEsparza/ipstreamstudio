@@ -1,0 +1,24 @@
+{
+  "identifier": "default",
+  "description": "Default capabilities for Ipstream Estudio",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "core:window:default",
+    "core:webview:default",
+    "core:app:default",
+    "dialog:default",
+    "dialog:allow-open",
+    "fs:default",
+    "fs:allow-read-text-file",
+    "fs:allow-read-dir",
+    "fs:allow-exists",
+    "fs:scope-appdata-recursive",
+    "fs:scope-appconfig-recursive",
+    "fs:scope-applocaldata-recursive",
+    "notification:default",
+    "shell:default",
+    "process:default"
+  ]
+}
